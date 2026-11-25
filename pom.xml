@@ -8,6 +8,7 @@
         <version>4.0.6</version>
         <relativePath/>
     </parent>
+    <packaging>pom</packaging>
     <groupId>io.delivx</groupId>
     <artifactId>delivx-platform</artifactId>
     <version>0.0.1-SNAPSHOT</version>
@@ -18,6 +19,7 @@
         <java.version>25</java.version>
         <mapstruct.version>1.6.3</mapstruct.version>
         <lombok-mapstruct-binding.version>0.2.0</lombok-mapstruct-binding.version>
+        <springdoc-openapi-starter-webmvc-ui.version>2.8.5</springdoc-openapi-starter-webmvc-ui.version>
     </properties>
 
     <dependencyManagement>
@@ -26,6 +28,11 @@
                 <groupId>org.mapstruct</groupId>
                 <artifactId>mapstruct</artifactId>
                 <version>${mapstruct.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.springdoc</groupId>
+                <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
+                <version>${springdoc-openapi-starter-webmvc-ui.version}</version>
             </dependency>
         </dependencies>
     </dependencyManagement>
@@ -64,5 +71,9 @@
             </plugin>
         </plugins>
     </build>
+
+    <modules>
+        <module>services/auth-service</module>
+    </modules>
 
 </project>
