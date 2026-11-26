@@ -1,5 +1,6 @@
 package io.delivx.authservice.entities;
 
+import io.delivx.authservice.enums.RoleName;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
@@ -19,8 +20,9 @@ public class Role {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
+    @Enumerated(EnumType.STRING)
     @Column(name = "name", nullable = false, unique = true, length = 50)
-    private String name;
+    private RoleName name;
 
     @ManyToMany(fetch = FetchType.LAZY)
     @JoinTable(
