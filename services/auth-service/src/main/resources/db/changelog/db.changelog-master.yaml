@@ -1,0 +1,7 @@
+databaseChangeLog:
+  - include:
+      file: 001-init-auth-schema.sql
+      relativeToChangelogFile: true
+  - include:
+      file: 002-insert-default-roles.sql
+      relativeToChangelogFile: true
